@@ -15,7 +15,7 @@ README.md
 
 🚀 Setup Instructions
 1. Clone or Download
-git clone https://github.com/your-username/funnel-data-assignment.git
+git clone https://github.com/Jillu534/funnel-data-assignment.git
 cd funnel-data-assignment
 
 
